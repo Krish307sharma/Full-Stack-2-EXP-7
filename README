@@ -1,0 +1,14 @@
+# Experiment 7 - RBAC using Spring Boot
+
+## Features
+- Public API (no authentication)
+- User API (USER & ADMIN)
+- Admin API (ADMIN only)
+
+## Technologies
+- Spring Boot
+- Spring Security
+
+## Users
+- user1 / user123 → USER
+- admin / admin123 → ADMIN
